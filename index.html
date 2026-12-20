@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Headers Checker — MH Jubayer</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  textarea { font-family: ui-monospace, monospace; font-size: .9rem; padding: .5rem; width: 100%; box-sizing: border-box; }
+  button { font-size: 1rem; padding: .5rem 1rem; cursor: pointer; margin: .4rem .3rem 0 0; }
+  .grade { font-weight: 700; font-size: 1.4rem; }
+  .grade-A, .grade-B { color: #1a7f37; } .grade-C, .grade-D { color: #b26a00; }
+  .grade-E, .grade-F { color: #b00020; }
+  .error { color: #b00020; }
+  .note { background: #f4f4f4; padding: .6rem .8rem; border-radius: .4rem; }
+  .pts { color: #666; font-size: .9rem; }
+  li { margin-bottom: .8rem; word-break: break-word; }
+  code, pre { background: #f4f4f4; border-radius: .3rem; }
+  code { padding: .1rem .3rem; }
+  pre { padding: .8rem; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>🛡️ Security Headers Checker</h1>
+<p>Paste a website's <strong>response headers</strong> — from
+<code>curl -I https://your-site.example</code> or your browser DevTools
+(Network tab → Response Headers). This page <strong>never visits any
+site</strong>; it grades the text you paste, right here, and explains every
+problem and its fix. Only check sites you own or are authorised to test.</p>
+
+<label>Response headers
+  <textarea id="headers" rows="12" spellcheck="false"></textarea>
+</label>
+<button id="go">Grade these headers</button>
+<div>
+  <button data-example="strong">Strong site</button>
+  <button data-example="typical">Typical site</button>
+  <button data-example="weak">Weak site</button>
+</div>
+<div id="out"></div>
+
+<p>Built in public by <a href="https://github.com/mhjubayerofficial">MH Jubayer</a>
+while studying Computer Network and Protocol Technology and building a career
+in cybersecurity.</p>
+
+<script type="module" src="./demo.js"></script>
+</body>
+</html>
